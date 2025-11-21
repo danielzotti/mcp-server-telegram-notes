@@ -1,0 +1,29 @@
+{
+	"servers": {
+		"dz-telegram-notes-dev": {
+			"type": "stdio",
+			"command": "npm",
+			"args": [
+				"run",
+				"dev"
+			],
+			"cwd": "${workspaceFolder}",
+			"dev": {
+				"watch": "src/**/*.ts",
+				"debug": {
+					"type": "node"
+				}
+			}
+		},
+		"dz-telegram-notes-prod": {
+			"type": "stdio",
+			"command": "npm",
+			"args": [
+				"run",
+				"start"
+			],
+			"cwd": "${workspaceFolder}"
+		}
+	},
+	"inputs": []
+}
